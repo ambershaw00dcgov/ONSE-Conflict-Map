@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Conflict Map </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <header>
+<div class="header-left">
+<div class="agency-tag">DC Office of Neighborhood Safety &amp; Engagement</div>
+<h1>Social Network <span>Conflict</span> Map</h1>
+</div>
+<div class="header-meta">
+<span>COP High-Risk Groups</span>
+<span>·</span>
+<span id="lastUpdate">Last updated Apr 3, 2026</span>
+<span class="badge badge-fy26">FY26</span>
+<span class="badge badge-fy25">FY25</span>
+<span class="badge badge-new">⬤ New FY26 Intel</span>
+</div>
+</header>
+<div class="controls">
+<div class="search-wrap">
+<span class="search-icon">⌕</span>
+<input type="text" id="searchInput" placeholder="Search communities, AKAs…">
+</div>
+<button class="filter-btn" id="btnAll" onclick="setFilter('all')">All</button>
+<button class="filter-btn" id="btnFeud" onclick="setFilter('feud')">⚡ Feuds Only</button>
+<button class="filter-btn" id="btnAlly" onclick="setFilter('ally')">🤝 Alliances Only</button>
+<div class="divider"></div>
+<button class="filter-btn" id="btnInternal" onclick="setRelFilter('internal')">Internal</button>
+<button class="filter-btn" id="btnExternal" onclick="setRelFilter('external')">External</button>
+<div class="divider"></div>
+<button class="filter-btn" id="btnNew" onclick="setFilter('new')">🔶 FY26 New</button>
+<span class="result-count" id="resultCount"></span>
+</div>
+<div class="main">
+<nav class="sidebar" id="sidebar"></nav>
+<div class="card-area" id="cardArea">
+<div class="no-results" id="noResults">
+<div class="no-results-icon">🔍</div>
+     No communities match your search.
+</div>
+</div>
+<div class="detail-panel" id="detailPanel">
+<div class="panel-inner" id="panelInner"></div>
+</div>
+</div>
+<div class="legend">
+<div class="legend-title">Legend</div>
+<div class="legend-row"><div class="legend-dot" style="background:var(--red)"></div> Active Feud</div>
+<div class="legend-row"><div class="legend-dot" style="background:var(--teal)"></div> Alliance</div>
+<div class="legend-row"><div class="legend-dot" style="background:var(--amber)"></div> External (cross-ward)</div>
+<div class="legend-row"><div class="legend-dot" style="background:var(--purple)"></div> Internal (same ward)</div>
+<div class="legend-row"><div class="legend-dot" style="background:var(--amber);box-shadow:0 0 6px var(--amber)"></div> FY26 New Intel</div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
